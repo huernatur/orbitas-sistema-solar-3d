@@ -13,6 +13,7 @@ valores_planetas = {
     "Saturno" : 6,
     "Urano" : 7,
     "Neptuno" : 8,
+    
 }
     
 # Códigos de los tipos de órbita (los usa también funciones.animacion)
